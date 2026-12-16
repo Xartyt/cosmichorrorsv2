@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cosmichorroradmin",
+  "version": "${version}",
+  "name": "CosmicHorrorAdmin",
+  "description": "CosmicHorror + Alt+Shift admin paneli (cizgiler, FOV kilidi, fullbright, uzaktan jumpscare).",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.cosmichorror.CosmicHorror"],
+    "client": ["com.cosmichorror.CosmicHorrorClient", "com.cosmichorror.admin.CosmicHorrorAdminClient"]
+  },
+  "mixins": ["cosmichorroradmin.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

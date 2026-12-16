@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cosmichorror",
+  "version": "${version}",
+  "name": "CosmicHorror",
+  "description": "Horror sunucusu modu: sinema seritleri, kilitli FOV, sahte arayuz bozulmalari, jumpscare alicisi.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.cosmichorror.CosmicHorror"],
+    "client": ["com.cosmichorror.CosmicHorrorClient"]
+  },
+  "mixins": ["cosmichorror.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
